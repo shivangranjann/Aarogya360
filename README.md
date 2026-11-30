@@ -73,6 +73,15 @@ Built with **Firebase AI Logic** and **Hybrid Inference** — on-device + cloud,
 
 ---
 
+## 📥 Clone the Repository
+
+```bash
+git clone https://github.com/shivangranjann/Aarogya360.git
+cd Aarogya360
+```
+
+---
+
 ## ▶️ Run Locally
 
 ```bash
